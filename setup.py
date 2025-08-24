@@ -8,6 +8,9 @@ load_dotenv()  # loads .env from the project root
 YT_CLIENT_ID = os.getenv("YT_CLIENT_ID")
 YT_CLIENT_SECRET = os.getenv("YT_CLIENT_SECRET")
 
+print("Client ID:", YT_CLIENT_ID)
+print("Client Secret:", YT_CLIENT_SECRET)
+
 # opens browser, writes oauth.json for authenticated session
 RefreshingToken.prompt_for_token(
     OAuthCredentials(YT_CLIENT_ID, YT_CLIENT_SECRET),
